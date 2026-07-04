@@ -7,3 +7,4 @@ yolov8n_ncnn_model/
 *.onnx
 venv/
 .claude/
+VisionAssist_Project_Contents.txt
