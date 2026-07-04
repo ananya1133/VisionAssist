@@ -6,3 +6,4 @@ yolov8n_ncnn_model/
 *.pt
 *.onnx
 venv/
+.claude/
