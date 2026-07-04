@@ -1,0 +1,17 @@
+[Unit]
+Description=VisionAssist AI Assistant
+After=multi-user.target sound.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/home/adithya/visionassist
+ExecStart=/home/adithya/visionassist/venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

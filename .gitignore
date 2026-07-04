@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+vosk-model/
+piper-voice/
+yolov8n_ncnn_model/
+*.pt
+*.onnx
+venv/

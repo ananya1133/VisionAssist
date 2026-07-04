@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/aditm/Desktop/**)",
+      "Bash(python -m markitdown \"el sem4 ph1.pptx\")",
+      "Bash(pip install *)",
+      "Bash(python main.py)",
+      "PowerShell(Get-Process python -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force -Confirm:$false)",
+      "PowerShell($paths = @\\(\"C:\\\\Program Files\\\\Tesseract-OCR\\\\tesseract.exe\", \"C:\\\\Program Files \\(x86\\)\\\\Tesseract-OCR\\\\tesseract.exe\", \"$env:LOCALAPPDATA\\\\Programs\\\\Tesseract-OCR\\\\tesseract.exe\", \"$env:USERPROFILE\\\\AppData\\\\Local\\\\Programs\\\\Tesseract-OCR\\\\tesseract.exe\"\\); foreach \\($p in $paths\\) { if \\(Test-Path $p\\) { Write-Host \"FOUND: $p\" } }; where.exe tesseract 2>&1)",
+      "Read(//c/Users/aditm/AppData/Local/Temp/claude/C--Users-aditm-Desktop-visionassist/7e109dff-0eef-4103-9c7a-0ac70ac56e65/tasks/**)",
+      "Bash(python -m markitdown \"3. Experiential Learning Phase -1 Template 22 Oct 2024.pptx\")",
+      "Bash(python test_voice.py)",
+      "Bash(python -c ' *)",
+      "Read(//c/Users/aditm/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/93d60f78-4d2d-4974-89f2-3eacc370fb10/7e98b672-aaf4-4025-9755-306eeb114589/skills/docx/**)",
+      "Bash(python scripts/office/unpack.py \"C:\\\\Users\\\\aditm\\\\Desktop\\\\4. EL report content \\(1\\).docx\" \"C:\\\\Users\\\\aditm\\\\Desktop\\\\el_report_unpacked\")"
+    ]
+  }
+}
